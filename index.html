@@ -1,0 +1,776 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-4bw+/aepP/YC94hEpVNVgiZdgIC5+VKNBQNGCHeKRQN+PtmoHDEXuppvnDJzQIu9" crossorigin="anonymous">
+
+</head>
+<style>
+    @media print {
+
+        /* Adjust font size, padding, and margins for printing */
+        body {
+            font-size: 10px;
+        }
+
+        /* Force tables to fit on one page */
+        .table {
+            page-break-inside: avoid;
+        }
+    }
+
+    .underlined-label {
+        position: relative;
+    }
+
+    .underlined-label::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        bottom: -2px;
+        /* Adjust this value to fine-tune the position of the line */
+        width: 100%;
+        height: 1px;
+        background-color: black;
+        /* You can change the color */
+        z-index: -1;
+    }
+</style>
+
+
+
+<body>
+    <div class="container-fluid mt-5">
+        <div class="row">
+            <div class="col-5">
+                <div class=" ">
+                    <img class="" src="logo.png" alt="Description of the image">
+                    <h1 class="ms-4">Survey Booklet</h1>
+
+                    <table class="w-25 table h-25 w-75 table-bordered border-5 border-dark">
+                        <thead>
+                            <tr>
+                                <th colspan="2" class="p-1 bg-secondary text-center">Name</th>
+                                <th class=" p-1 border-right bg-secondary text-center">Code</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="p-1 w-25 border-right"><b>Province/Territory</b></td>
+                                <td class="p-1 border-right w-25"></td>
+                                <td class="p-1 w-25"> </td>
+                            </tr>
+                            <tr>
+                                <td class="p-1 border-right"><b>Village/Block</b></td>
+                                <td class="p-1 border-right"></td>
+                                <td class="p-1"></td>
+                            </tr>
+                            <tr>
+                                <td class="p-1 border-right"><b>District</b></td>
+                                <td class="p-1 border-right"></td>
+                                <td class="p-1"> </td>
+                            </tr>
+                    </table>
+
+                    <table class="table table-bordered h-25 w-75 border-dark">
+                        <thead>
+                            <tr>
+                                <th class="p-1 bg-secondary"></th>
+                                <th class="p-1 bg-secondary">Volunteer Name</th>
+                                <th class="p-1 bg-secondary">Phone Number:</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="p-1"><b>1.</b></td>
+                                <td class="p-1"></td>
+                                <td class="p-1"></td>
+                            </tr>
+                            <tr>
+                                <td class="p-1"><b>2.</b></td>
+                                <td class="p-1"></td>
+                                <td class="p-1"></td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                    <table class="table table-bordered h-25 w-75 border-dark">
+                        <thead>
+                            <tr>
+                                <th class="p-1 bg-secondary"></th>
+                                <th class="p-1 bg-secondary">Master Trainee Name</th>
+                                <th class="p-1 bg-secondary">Phone Number:</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="p-1"><b>1.</b></td>
+                                <td class="p-1"></td>
+                                <td class="p-1"></td>
+                            </tr>
+                            <tr>
+                                <td class="p-1"><b>2.</b></td>
+                                <td class="p-1"></td>
+                                <td class="p-1"></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div class=" col-7">
+
+                <div class="">
+                    <table class=" table table-bordered border  w-100 h-25 border-dark">
+                        <thead>
+                            <tr>
+                                <th colspan="3" class="p-1 bg-dark text-light text-center">For office use only</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="p-1"><b>Received Date</b></td>
+                            </tr>
+                            <tr>
+                                <td class="p-1"><b>Checked Date</b></td>
+                            </tr>
+
+                            <tr>
+                                <td class="p-1 bg-secondary"></td>
+                                <td class="p-1 bg-secondary"><b>Name</b></td>
+                                <td class="p-1 bg-secondary"><b>Signature</b></td>
+                            </tr>
+
+                            <tr>
+                                <td class="p-1"><b>Checked by</b></td>
+                                <td class="p-1"></td>
+                                <td class="p-1"></td>
+                            </tr>
+                            <tr>
+                                <td class="p-1"><b>Entered Date</b></td>
+                            </tr>
+
+                            <tr>
+                                <td class="p-1 bg-secondary"></td>
+                                <td class="p-1 bg-secondary"><b>Name</b></td>
+                                <td class="p-1 bg-secondary"><b>Signature</b></td>
+                            </tr>
+
+                            <tr>
+                                <td class="p-1"><b>Entered by</b></td>
+                                <td class="p-1"></td>
+                                <td class="p-1"></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <table class="table table-bordered border mt-5 mb-5 w-100 border-dark">
+                        <thead>
+                            <tr>
+                                <th colspan="6" class="p-1 bg-dark text-light border-end-0 text-center">For Volunteers
+                                    and Partner's Data Checker</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td colspan="2" class=""><b>Data Checker Name</b></td>
+
+                            </tr>
+                            <tr>
+                            <tr>
+                                <td rowspan="" class="">Signature</td>
+                                <td class="w-50"></td>
+                                <td rowspan="1" colspan="2" class="p-1">Checked by Volunteers</td>
+                                <td rowspan="1" colspan="2" class="p-1 border-end-0">Verified by Partner's Data Checker
+                                </td>
+
+
+
+                            </tr>
+                            <tr>
+                                <td colspan="2" class="p-1 text-center bg-secondary border-end-0"><b>Government School
+                                        Sheet</b></td>
+                                <td class="p-1 bg-secondary">Yes</td>
+                                <td class="p-1 bg-secondary">No</td>
+                                <td class="p-1 bg-secondary">Yes</td>
+                                <td colspan="" class="p-1 bg-secondary">No</td>
+                            </tr>
+                            </tr>
+
+
+                            </tr>
+                            <tr>
+                                <td colspan="2" class="p-1">School type section filled?</td>
+                                <td class="p-1"></td>
+                                <td class="p-1"></td>
+                                <td class="p-1"></td>
+                                <td class="p-1"></td>
+                            </tr>
+                            <tr>
+                                <td colspan="2" class="p-1">School EMIS/SEMIS/BEMIS section filled?</td>
+                                <td class="p-1"></td>
+                                <td class="p-1"></td>
+                                <td class="p-1"></td>
+                                <td class="p-1"></td>
+                            </tr>
+                            <tr>
+                                <td colspan="2" class="p-1">Children enrollment & attendance section filled?</td>
+                                <td class="p-1"></td>
+                                <td class="p-1"></td>
+                                <td class="p-1"></td>
+                                <td class="p-1"></td>
+                            </tr>
+                            <tr>
+                                <td colspan="2" class="p-1">Class observation section filled?</td>
+                                <td class="p-1"></td>
+                                <td class="p-1"></td>
+                                <td class="p-1"></td>
+                                <td class="p-1"></td>
+                            </tr>
+                            <tr>
+                                <td colspan="2" class="p-1">Teacher information section filled?</td>
+                                <td class="p-1"></td>
+                                <td class="p-1"></td>
+                                <td class="p-1"></td>
+                                <td class="p-1"></td>
+                            </tr>
+                            <tr>
+                                <td colspan="2" class="p-1">School facilities section filled?</td>
+                                <td class="p-1"></td>
+                                <td class="p-1"></td>
+                                <td class="p-1"></td>
+                                <td class="p-1"></td>
+                            </tr>
+                            <tr>
+                                <td colspan="2" class="p-1">School funds information available?</td>
+                                <td class="p-1"></td>
+                                <td class="p-1"></td>
+                                <td class="p-1"></td>
+                                <td class="p-1"></td>
+                            </tr>
+                            <tr>
+                                <td colspan="2" class="p-1 bg-secondary text-center"><b>Household Sheet</b></td>
+                                <td class="p-1 bg-secondary">Yes</td>
+                                <td class="p-1 bg-secondary">No</td>
+                                <td class="p-1 bg-secondary">Yes</td>
+                                <td class="p-1 bg-secondary border-end-0">No</td>
+                            </tr>
+                            <tr>
+                                <td colspan="2" class="p-1">Children's mother code correctly filled?</td>
+                                <td class="p-1"></td>
+                                <td class="p-1"></td>
+                                <td class="p-1"></td>
+                                <td class="p-1"></td>
+                            </tr>
+                            <tr>
+                                <td colspan="2" class="p-1">Children gender and age section filled?</td>
+                                <td class="p-1"></td>
+                                <td class="p-1"></td>
+                                <td class="p-1"></td>
+                                <td class="p-1"></td>
+                            </tr>
+                            <tr>
+                                <td colspan="2" class="p-1">Children education status section filled?</td>
+                                <td class="p-1"></td>
+                                <td class="p-1"></td>
+                                <td class="p-1"></td>
+                                <td class="p-1"></td>
+                            </tr>
+                            <tr>
+                                <td colspan="2" class="p-1">Children (5-16 years) assessed for all 4 tools of
+                                    assessment?</td>
+                                <td class="p-1"></td>
+                                <td class="p-1"></td>
+                                <td class="p-1"></td>
+                                <td class="p-1"></td>
+                            </tr>
+                            <tr>
+                                <td colspan="2" class="p-1">Children parental information filled?</td>
+                                <td class="p-1"></td>
+                                <td class="p-1"></td>
+                                <td class="p-1"></td>
+                                <td class="p-1"></td>
+                            </tr>
+                            <tr>
+                                <td colspan="2" class="p-1">Mother's code are aligned with their children names?</td>
+                                <td class="p-1"></td>
+                                <td class="p-1"></td>
+                                <td class="p-1"></td>
+                                <td class="p-1"></td>
+                            </tr>
+                            <tr>
+                                <td colspan="2" class="p-1">Household indicators filled?</td>
+                                <td class="p-1"></td>
+                                <td class="p-1"></td>
+                                <td class="p-1"></td>
+                                <td class="p-1"></td>
+                            </tr>
+
+                        </tbody>
+                    </table>
+
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <div style="height: 50px; margin-top: 255px;" class="d-flex">
+        <div style="width: 85px;">
+            <img class="h-100 mt-2" src="logo1.png" alt="Description of the image">
+        </div>
+        <div class=" w-100 h-100 bg-dark ms-5 mt-2">
+            <h3 class=" p-1 text-light text-center ">Village
+                Observation - Sheet </h3>
+        </div>
+    </div>
+
+    <table class="border w-100 mt-4 table-bordered border-dark">
+        <tr>
+            <td><span>Village/Block Code:________________</span></td>
+            <td><span>Village Name:_____________________________</span></td>
+            <td><span>Town/UC Name:____________</span></td>
+            <td><span>Tehsil/Taluka Name:____________</span></td>
+            <td><span>District Name:____________ </span></td>
+        </tr>
+
+    </table>
+
+    <h4 class="text-center">SURVEYED HOUSEHOLD IDENTIFICATION FOR MONITORING</h4>
+    <div class="">
+        <textarea class="border border-dark" name="" id="" cols="240" rows="30"></textarea>
+    </div>
+
+    <div class="border border-2 border-dark">
+        First, draw a rough sketch of sampled VILLAGE on a rough sheet, Verify all the information on the sketch
+        with prople in the VILLAGE as you walk around. Once everyone agrees that the rough sketch is a good
+        representation of the VILLAGE, and it matches with your experiences of walking around the whole VILLAGE, then
+        copy the sketch on this sheet. Show the different sections of the surveyed VILLAGE and number them on the
+        sketch.
+    </div>
+
+    <table class="table table-bordered border border-dark">
+        <thead>
+            <th colspan="12" class="text-center bg-secondary">VILLAGE FACILITIES</th>
+        </thead>
+        <tr>
+            <td class="bg-secondary" rowspan="2">V01:Approximate<br> Population</td>
+
+            <td class="bg-secondary" rowspan="2">V02:Approximate<br>Households</td>
+            <td class="bg-secondary">V03:Local Languages</td>
+            <td class="bg-secondary" rowspan="2">V04:Electricity</td>
+            <td class="bg-secondary" rowspan="2">V05:Gas</td>
+            <td class="bg-secondary">V06:Government School</td>
+            <td class="bg-secondary">V07:Private School</td>
+            <td class="bg-secondary">V08:Madrassa</td>
+            <td class="bg-secondary">V09:Private Clinic</td>
+            <td class="bg-secondary">V010:Hospital</td>
+            <td class="bg-secondary">V011:Dispensary</td>
+            <td class="bg-secondary">V012:Maternity Center</td>
+        </tr>
+
+        <tr>
+            <td> Write the name of Languages</td>
+            <td class="text-center"><input class="mt-4" type="checkbox" name="checkbox1"> Yes
+                <input type="checkbox" name="checkbox2"> No
+            </td>
+            <td class="text-center"><input class="mt-4" type="checkbox" name="checkbox1"> Yes
+                <input type="checkbox" name="checkbox2"> No
+            </td>
+            <td class="text-center"><input class="mt-4" type="checkbox" name="checkbox1"> Yes
+                <input type="checkbox" name="checkbox2"> No
+            </td>
+            <td class="text-center"><input class="mt-4" type="checkbox" name="checkbox1"> Yes
+                <input type="checkbox" name="checkbox2"> No
+            </td>
+            <td class="text-center"><input class="mt-4" type="checkbox" name="checkbox1"> Yes
+                <input type="checkbox" name="checkbox2"> No
+            </td>
+            <td class="text-center"><input class="mt-4" type="checkbox" name="checkbox1"> Yes
+                <input type="checkbox" name="checkbox2"> No
+            </td>
+            <td class="text-center"><input class="mt-4" type="checkbox" name="checkbox1"> Yes
+                <input type="checkbox" name="checkbox2"> No
+            </td>
+
+
+        </tr>
+        <tr>
+            <td><br>Given Number:<br><br>_______________<br><br></td>
+            <td><br>Given Number:<br><br>_______________<br><br></td>
+            <td>1.________________<br>
+                2.________________<br>
+                3.________________<br>
+                4.________________</td>
+            <td class="text-center"><input class="mt-4" type="checkbox" name="checkbox1"> Yes<br>
+                <input type="checkbox" name="checkbox2"> No
+            </td>
+            <td class="text-center"><input class="mt-4" type="checkbox" name="checkbox3"> Yes<br>
+                <input type="checkbox" name="checkbox4"> No
+            </td>
+            <td class="text-center">if yes, give number: <br>
+                _______________</td>
+            <td class="text-center">if yes, give number: <br>
+                a.Purely Private:_________ <br>
+                b.Foundation Assisted <br>(PEF/SEF etc):_________ <br>
+                c.Trust/NGO/Community Funded:_________ <br>
+                d.Special Education:_________</td>
+            <td class="text-center">if yes, give number: <br>
+                _______________</td>
+            <td class="text-center">if yes, give number: <br>
+                _______________</td>
+
+            <td class="text-center">if yes, give number: <br>
+                a.Government:_________ <br>
+                b.Private:_________ <br>
+                c.Trust/NGO/Community <br> Sponserd:_________ <br>
+            </td>
+            <td class="text-center">if yes, give number: <br>
+                a.Government:_________ <br>
+                b.Private:_________ <br>
+                c.Trust/NGO/Community <br> Sponserd:_________ <br>
+            </td>
+            <td class="text-center">if yes, give number: <br>
+                a.Government:_________ <br>
+                b.Private:_________ <br>
+                c.Trust/NGO/Community <br> Sponserd:_________ <br>
+            </td>
+
+        </tr>
+
+    </table>
+    <div style="height: 50px;" class="d-flex mt-5">
+        <div style="width: 85px;">
+            <img class="h-100 mt-2" src="logo1.png" alt="Description of the image">
+        </div>
+        <div class=" w-100 h-100 bg-dark ms-5 mt-2">
+            <h3 class=" p-1 text-light text-center ">Government
+                School Observation - Sheet 1</h3>
+        </div>
+    </div>
+    <p class="mt-3">
+        <b>Instructions: </b>
+        <span>Visit any government school. First preference to be given to High School then Middle then Primary. If
+            there is no government school in the village, then visit the nearest government school. Meet the Head
+            Teacher
+            (in the absence of HT, meet the senior most teacher of school). Documents required: Enrollment / attendance
+            register.
+        </span>
+    </p>
+
+    <table class="table table-bordered border border-dark">
+        <tr>
+            <td style="font-size: 15px;" class="bg-secondary">Name of School:</td>
+            <td class="w-25" colspan="2"></td>
+            <td class="bg-secondary">Village/Block:</td>
+            <td class="w-25"></td>
+            <td class="bg-secondary">Tehsil/Taluka:</td>
+            <td class="w-25"></td>
+        </tr>
+        <tr>
+            <td class="bg-secondary">District/Agency:</td>
+            <td colspan="2"> </td>
+            <td class="bg-secondary">Province/Territory:</td>
+            <td></td>
+            <td class="bg-secondary">Target/Village:</td>
+            <td></td>
+        </tr>
+    </table>
+
+    <div class="d-flex">
+        <div style="width: 400px">
+            <table class="table table-bordered border w-100 border-dark">
+                <thead>
+                    <th colspan="12" class="text-center bg-secondary">From which class to which (Tick only
+                        one)</th>
+                </thead>
+                <tr>
+                    <td>Kachi/ <br>ECE to 5 <br><br>
+                        <input class="ms-2" type="checkbox" name="checkbox5">
+                    </td>
+                    <td>Class 1 to 5<br><br><br>
+                        <input class="ms-3" type="checkbox" name="checkbox5">
+                    </td>
+                    <td>Class 1 to 8<br><br><br>
+                        <input class="ms-3" type="checkbox" name="checkbox5">
+                    </td>
+                    <td>Class 1 to 10<br><br><br>
+                        <input class="ms-3" type="checkbox" name="checkbox5">
+                    </td>
+                    <td class="text-center">Others <br> mention here <br><br>
+                        ________ </td>
+                </tr>
+            </table>
+        </div>
+
+
+        <div style="width: 350px;">
+            <table style="height: 1px;" class="table ms-1 table-bordered border w-100 border-dark">
+                <thead>
+                    <th colspan="12" class="text-center bg-secondary">Co-Ed or single gender school (Tick only one)</th>
+                </thead>
+                <tr>
+                    <td class="text-center">Boys <br>& Girls <br> School <br>
+                        <input class="" type="checkbox" name="checkbox5">
+                    </td>
+                    <td class="text-center">Boys Only <br> School<br><br>
+                        <input class="ms-2" type="checkbox" name="checkbox5">
+                    </td>
+                    <td class="text-center">Girls Only <br> School<br><br>
+                        <input class="ms-2" type="checkbox" name="checkbox5">
+                    </td>
+
+                </tr>
+            </table>
+        </div>
+
+
+        <div style="width: 460px">
+            <table class="table table-bordered border w-100 ms-2 border-dark">
+                <thead>
+                    <th colspan="12" class="text-center bg-secondary">Medium of Instruction (Tick only one)</th>
+                </thead>
+                <tr>
+                    <td class="text-center">English <br>Medium <br><br>
+                        <input class="ms-2" type="checkbox" name="checkbox5">
+                    </td>
+                    <td class="text-center">Urdu Medium<br><br><br>
+                        <input class="ms-2" type="checkbox" name="checkbox5">
+                    </td>
+                    <td class="text-center">Sindhi Medium<br><br><br>
+                        <input class="ms-2" type="checkbox" name="checkbox5">
+                    </td>
+
+                    <td class="text-center">Others <br> mention here <br><br>
+                        ________ </td>
+                </tr>
+            </table>
+        </div>
+
+    </div>
+
+    <div class="d-flex">
+
+        <div class="" style="width: 400px;">
+            <table class="table table-bordered border h-100 border-dark w-100">
+                <thead>
+                    <tr>
+                        <th colspan="12">EMIS/BMIS/SEMIS Code:</th>
+                    </tr>
+                    <tr>
+                        <th colspan="12">School Established Year:</th>
+                    </tr>
+                </thead>
+                <tr>
+                    <td class="text-center mt-5" rowspan="">Date of Survey:</td>
+                    <td colspan="3"></td>
+                </tr>
+                <tr>
+                    <td class="text-center mt-5">Start Time:</td>
+                    <td class="w-25"></td>
+                    <td class="text-center mt-5">End Time:</td>
+                    <td class="w-25"></td>
+                </tr>
+
+
+            </table>
+        </div>
+
+        <div style="width: 810px;">
+            <table class="ms-2 h-75 table table-bordered  border border-dark">
+                <thead>
+                    <tr>
+                        <th class="text-center bg-secondary" rowspan="2"> (i) Children's Enrollment and Attendance</th>
+                        <td colspan="12">Class/Grade</td>
+                        <td colspan="3">Total</td>
+                    </tr>
+                    <td class="bg-secondary">ECE/Class Kachi</td>
+                    <td class="bg-secondary">Class Pakki</td>
+                    <td class="bg-secondary">1</td>
+                    <td class="bg-secondary">2</td>
+                    <td class="bg-secondary">3</td>
+                    <td class="bg-secondary">4</td>
+                    <td class="bg-secondary">5</td>
+                    <td class="bg-secondary">6</td>
+                    <td class="bg-secondary">7</td>
+                    <td class="bg-secondary">8</td>
+                    <td class="bg-secondary">9</td>
+                    <td class="bg-secondary">10</td>
+                    <td class="bg-secondary">Boys</td>
+                    <td class="bg-secondary">Girls</td>
+                    <td class="bg-secondary">Others</td>
+
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Children's Enrollment <br>
+                            (Take from register yourself)</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>Children's attendance today* <br>
+                            (Head Count)</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>Number of children enrolled <br>
+                            (aged 4 and below)</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td class="border-end-0"></td>
+
+                    </tr>
+
+                </tbody>
+
+            </table>
+            <p class="ms-3 ">*Note: Take a headcount of children in the room. If merged groups, ask the children of each
+                class
+                to raise their hands separately and then count accordingly.
+            </p>
+        </div>
+
+    </div>
+
+    <div class="d-flex mt-1">
+        <div class="w-50">
+            <table class="table table-bordered border border-dark">
+                <thead>
+                    <th class="text-center">(ii) Classroom Observations</th>
+                </thead>
+            </table>
+        </div>
+        <div class="" style="width: 600px;">
+            <table class="ms-1 table table-bordered border border-dark">
+                <thead>
+                    <th class="text-center">(ii) Health and Disability</th>
+                </thead>
+            </table>
+        </div>
+    </div>
+
+    <div class="d-flex">
+        <div class="w-50">
+            <table class="table table-bordered border border-dark">
+                <thead>
+                    <th class="text-center" rowspan="2">Observe and tick the relevant box.</th>
+                    <th colspan="2">Class 2</th>
+                    <th colspan="2">Class 8</th>
+                    <tr>
+                        <td>Yes</td>
+                        <td>No</td>
+                        <td>Yes</td>
+                        <td>No</td>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td></td>
+                        <td colspan="2"></td>
+                    </tr>
+                    <tr>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+
+                    <tr>
+                        <td rowspan="3">
+                            <td colspan="2"></td>
+                        </td>
+                        <td colspan="2"></td>
+                    </tr>                    
+                    <tr>
+                        <td colspan="2"></td>
+                    </tr>
+                    <tr>
+                        <td colspan="2"></td>
+                    </tr>
+
+                    <tr>
+                        <td></td>
+                        <td colspan="2"></td>
+                    </tr>
+
+                </tbody>
+            </table>
+        </div>
+        <div class="" style="width: 600px;">
+            <table class="ms-1 table table-bordered border border-dark">
+                <thead>
+                    <th class="text-center">(ii) Health and Disability</th>
+                </thead>
+            </table>
+        </div>
+    </div>
+
+
+
+
+</body>
+
+</html>
